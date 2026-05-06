@@ -1,0 +1,22 @@
+# .dockerignore
+# ⚠️ Do NOT add build/web here — Docker needs those files!
+
+.git/
+.gitignore
+.idea/
+.vscode/
+android/
+ios/
+macos/
+windows/
+linux/
+test/
+*.md
+.DS_Store
+Thumbs.db
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Exclude everything EXCEPT build/web
+# build/ is kept because we need build/web/
